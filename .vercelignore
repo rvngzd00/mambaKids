@@ -1,0 +1,7 @@
+audit
+tests
+scripts
+node_modules
+dist
+*.zip
+*.md

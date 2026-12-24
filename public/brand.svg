@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -3 212 77" overflow="visible">
+<defs>
+<path id="M" d="M750 -1Q661 -1 661 19L640 420L518 14Q514 2 450.0 2.0Q386 2 384 13L258 424L244 25Q243 10 206.0 4.5Q169 -1 144.5 -1.0Q120 -1 97 2Q49 9 50 27L73 677Q73 701 195 701Q231 701 283.0 695.5Q335 690 341 674L453 359L551 675Q560 701 689 701Q726 701 777.5 695.5Q829 690 829 676L858 20Q858 9 819.0 4.0Q780 -1 750 -1Z"/>
+<path id="A" d="M520 -2Q433 -2 426 26L393 155H234L205 31Q199 0 109 0Q61 0 38.0 5.5Q15 11 15 14L192 691Q192 699 329.0 699.0Q466 699 466 691L639 13Q639 6 593.0 2.0Q547 -2 520 -2ZM259 282H364L319 489H313Z"/>
+<path id="B" d="M541 519Q541 415 451 361Q500 343 533.0 299.0Q566 255 566.0 174.5Q566 94 506.5 47.0Q447 0 336 0H100Q83 0 72.0 11.5Q61 23 61 42V682Q61 693 64.5 696.5Q68 700 79 700H307Q541 700 541 519ZM253 538V407H258Q354 407 354 471Q354 506 335.5 522.0Q317 538 274 538ZM253 289V159H271Q314 159 334.0 175.0Q354 191 354.0 226.0Q354 261 335.5 275.0Q317 289 274 289Z"/>
+</defs>
+<g stroke="white" stroke-linejoin="round" stroke-width="166">
+<use href="#M" fill="#7946ee" transform="rotate(-9 27 40) translate(6 57) scale(.054 -.054)"/>
+<use href="#A" fill="#ff5994" transform="rotate(6 67 40) translate(51 57) scale(.054 -.054)"/>
+<use href="#M" fill="#ffaf12" transform="rotate(-5 108 40) translate(86 54) scale(.054 -.054)"/>
+<use href="#B" fill="#0ec6b6" transform="rotate(6 149 40) translate(131 57) scale(.054 -.054)"/>
+<use href="#A" fill="#8950f4" transform="rotate(-5 179 40) translate(164 58) scale(.054 -.054)"/>
+</g>
+<g stroke="none" stroke-linejoin="round" stroke-width="166">
+<use href="#M" fill="#7946ee" transform="rotate(-9 27 40) translate(6 57) scale(.054 -.054)"/>
+<use href="#A" fill="#ff5994" transform="rotate(6 67 40) translate(51 57) scale(.054 -.054)"/>
+<use href="#M" fill="#ffaf12" transform="rotate(-5 108 40) translate(86 54) scale(.054 -.054)"/>
+<use href="#B" fill="#0ec6b6" transform="rotate(6 149 40) translate(131 57) scale(.054 -.054)"/>
+<use href="#A" fill="#8950f4" transform="rotate(-5 179 40) translate(164 58) scale(.054 -.054)"/>
+</g>
+<path d="M92 12 86 5M101 9 102 2M111 12 118 5" stroke="#ffb400" stroke-width="4.4" stroke-linecap="round" fill="none"/></svg>
