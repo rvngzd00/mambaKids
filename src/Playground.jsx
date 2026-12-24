@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { Rotate3D } from 'lucide-react'
 const labels = { lv: 'Pagriezt 3D modeli', en: 'Rotate 3D model', ru: 'Повернуть 3D-модель' }
-export function Playground({ lang, paused, t }) {
+export function Playground({ lang, paused }) {
   const mount = useRef(null)
   const api = useRef(null)
   const [ready, setReady] = useState(false)
@@ -35,13 +35,11 @@ export function Playground({ lang, paused, t }) {
       <div className={'modelView' + (ready ? ' active' : '')} ref={mount} aria-hidden="true">
         {!ready && <img src="/zone1.webp" loading="lazy" alt="" />}
       </div>
-      {ready ? (
+      {ready && (
         <button onClick={() => api.current?.spin()}>
           <Rotate3D />
           {labels[lang]}
         </button>
-      ) : (
-        <small>{t.art}</small>
       )}
     </div>
   )

@@ -417,7 +417,7 @@ function App() {
               </svg>
             </a>
           </div>
-          <div className="credit">CRAFTED BY RVNGZD ©</div>
+          <div className="credit">CRAFTED BY RVNGZD®</div>
         </div>
       </footer>
       {modal && (
@@ -426,7 +426,6 @@ function App() {
             <div className="areaDetail">
               <div className={'detailArt tone' + modal.area}>
                 <img alt={t.art} src={'/zone' + modal.area + '.webp'} />
-                <small>{t.art}</small>
               </div>
               <div className="detailBody">
                 <b>
