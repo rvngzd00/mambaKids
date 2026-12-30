@@ -417,7 +417,7 @@ function App() {
               </svg>
             </a>
           </div>
-          <div className="credit">CRAFTED BY RVNGZD®</div>
+          <div className="credit"><a className="creator-link" href="https://rvngzd.com/" target="_blank" rel="noopener noreferrer">CRAFTED BY RVNGZD ©</a></div>
         </div>
       </footer>
       {modal && (
